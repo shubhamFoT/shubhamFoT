@@ -18,7 +18,7 @@ I modeled a 5.12 kWh battery system for solar and EV applications. I compared li
 
 ### [AeroTwin](https://shubham-portfolio-six-rho.vercel.app/projects/aerotwin) · Embedded systems
 
-I’m designing on CAD onboard diagnostics for electric aviation. The ESP32-S3 design combines 32 kHz audio from an INMP441 microphone with 1 kHz electrical measurements from an INA219 to monitor equipment health.
+I’m designed on CAD, onboard diagnostics for electric aviation. The ESP32-S3 design combines 32 kHz audio from an INMP441 microphone with 1 kHz electrical measurements from an INA219 to monitor equipment health.
 
 ## Technical expertise
 
